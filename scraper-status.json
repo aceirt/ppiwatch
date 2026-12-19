@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-19T04:30:41Z",
+  "lastRunAt": "2026-12-19T11:41:21Z",
   "exitCode": 0,
   "status": "success",
-  "listingCount": 75,
+  "listingCount": 76,
   "source": "ppi-scraper-live-v1",
-  "message": "Scraped 75 listings — success"
+  "message": "Scraped 76 listings — success"
 }
